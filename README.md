@@ -1,5 +1,7 @@
 # Kanban Pro
 
+link de la pagina (https://ianlopezz.github.io/Kanban-old-archive-/)
+
 Aplicació Kanban d'una sola pàgina amb estètica retro. Permet crear tasques, canviar-les de columna, reordenar-les i veure-les en un calendari.
 
 ## Com fer-la servir
